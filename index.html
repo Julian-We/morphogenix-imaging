@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>★ MORPHOGENIX IMAGING SOLUTIONS ★ - Standing Tall in Microscopy Since 1995!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* 90s STYLE BABY! */
+        body {
+            background-color: #FF00FF;
+            background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100"><rect fill="%23FF00FF" width="100" height="100"/><circle fill="%2300FFFF" cx="25" cy="25" r="10" opacity="0.3"/><circle fill="%23FFFF00" cx="75" cy="75" r="15" opacity="0.3"/></svg>');
+            font-family: "Comic Sans MS", "Comic Sans", "Comic Neue", sans-serif;
+            color: #FFFF00;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 10px;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(45deg, #FF0000, #FF6600, #FFFF00, #00FF00, #0000FF, #9900FF);
+            background-size: 600% 600%;
+            animation: rainbow 3s ease infinite;
+            text-align: center;
+            padding: 20px;
+            border: 8px ridge #00FFFF;
+        }
+
+        @keyframes rainbow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        h1 {
+            font-size: 3.5em;
+            font-weight: bold;
+            background: linear-gradient(
+                90deg,
+                #FF0000 0%,
+                #FF7F00 14%,
+                #FFFF00 28%,
+                #00FF00 42%,
+                #00FFFF 56%,
+                #0000FF 70%,
+                #9400D3 84%,
+                #FF0000 100%
+            );
+            background-size: 200% 100%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin: 0;
+            transform: perspective(300px) rotateX(15deg) scaleY(1.3);
+            letter-spacing: 4px;
+            filter: drop-shadow(4px 4px 0px #000000) drop-shadow(-2px -2px 0px #FFFFFF) drop-shadow(2px 0px 0px #333);
+            animation: wordart-shimmer 3s linear infinite;
+            text-transform: uppercase;
+        }
+
+        @keyframes wordart-shimmer {
+            0% { background-position: 0% 50%; }
+            100% { background-position: 200% 50%; }
+        }
+
+        .tagline {
+            font-size: 1.5em;
+            color: #FF0000;
+            text-shadow: 2px 2px #FFFF00;
+            animation: blink 1s infinite;
+        }
+
+        @keyframes blink {
+            0%, 49% { opacity: 1; }
+            50%, 100% { opacity: 0; }
+        }
+
+        /* NAVIGATION */
+        nav {
+            background-color: #008080;
+            border: 5px outset #00FFFF;
+            padding: 10px;
+            text-align: center;
+            margin: 10px 0;
+        }
+
+        nav a {
+            color: #FFFF00;
+            text-decoration: none;
+            font-size: 1.2em;
+            margin: 0 15px;
+            padding: 5px 10px;
+            background-color: #000080;
+            border: 3px outset #0000FF;
+        }
+
+        nav a:hover {
+            background-color: #FF0000;
+            border-style: inset;
+        }
+
+        /* MARQUEE STYLE */
+        .marquee {
+            background-color: #000000;
+            color: #00FF00;
+            padding: 10px;
+            font-size: 1.3em;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+
+        .marquee-content {
+            display: inline-block;
+            animation: scroll 30s linear infinite;
+        }
+
+        @keyframes scroll {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+
+        /* MAIN CONTENT */
+        .content {
+            background-color: #00008B;
+            border: 5px ridge #FF00FF;
+            padding: 20px;
+            margin: 10px 0;
+        }
+
+        h2 {
+            color: #00FFFF;
+            text-align: center;
+            text-shadow: 2px 2px #FF0000;
+            border-bottom: 3px dashed #FFFF00;
+            padding-bottom: 10px;
+        }
+
+        p {
+            font-size: 1.1em;
+            line-height: 1.6;
+            color: #FFFFFF;
+        }
+
+        /* IMAGE GALLERY */
+        .gallery {
+            background-color: #800080;
+            border: 5px groove #00FF00;
+            padding: 20px;
+            margin: 10px 0;
+        }
+
+        .gallery-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .gallery-item {
+            background-color: #FFFF00;
+            border: 5px outset #FF6600;
+            padding: 10px;
+            text-align: center;
+            max-width: 280px;
+        }
+
+        .gallery-item img {
+            max-width: 250px;
+            max-height: 200px;
+            border: 3px solid #FF0000;
+        }
+
+        .gallery-item p {
+            color: #000080;
+            font-weight: bold;
+            margin: 10px 0 0 0;
+            font-size: 0.9em;
+        }
+
+        /* SERVICES SECTION */
+        .services {
+            background-color: #006400;
+            border: 5px double #FFFF00;
+            padding: 20px;
+            margin: 10px 0;
+        }
+
+        .services ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .services li {
+            background-color: #FF6600;
+            color: #000000;
+            margin: 10px 0;
+            padding: 15px;
+            border: 3px outset #FFFF00;
+            font-size: 1.1em;
+        }
+
+        .services li:before {
+            content: "👉 ";
+        }
+
+        /* TESTIMONIALS */
+        .testimonials {
+            background-color: #4B0082;
+            border: 5px ridge #00FFFF;
+            padding: 20px;
+            margin: 10px 0;
+        }
+
+        .testimonial {
+            background-color: #FFD700;
+            color: #000000;
+            padding: 15px;
+            margin: 15px 0;
+            border: 4px inset #FF0000;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            font-style: normal;
+            font-weight: bold;
+            text-align: right;
+            color: #800000;
+        }
+
+        /* COUNTER */
+        .counter {
+            background-color: #000000;
+            color: #00FF00;
+            text-align: center;
+            padding: 15px;
+            border: 3px solid #00FF00;
+            margin: 10px 0;
+            font-family: monospace;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #FF0000;
+            border: 5px ridge #FFFF00;
+            text-align: center;
+            padding: 20px;
+            margin-top: 10px;
+        }
+
+        footer p {
+            color: #FFFF00;
+            margin: 5px 0;
+        }
+
+        .email-link {
+            color: #00FFFF;
+            font-size: 1.3em;
+        }
+
+        /* UNDER CONSTRUCTION */
+        .construction {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .construction img {
+            width: 100px;
+        }
+
+        /* GUESTBOOK BUTTON */
+        .guestbook-btn {
+            display: inline-block;
+            background-color: #FF00FF;
+            color: #FFFF00;
+            font-size: 1.5em;
+            padding: 15px 30px;
+            border: 5px outset #00FFFF;
+            text-decoration: none;
+            margin: 20px;
+            animation: pulse 0.5s infinite alternate;
+        }
+
+        @keyframes pulse {
+            from { transform: scale(1); }
+            to { transform: scale(1.1); }
+        }
+
+        .hot-icon {
+            color: #FF0000;
+            animation: blink 0.5s infinite;
+        }
+
+        /* HR STYLING */
+        hr {
+            border: none;
+            height: 5px;
+            background: repeating-linear-gradient(
+                90deg,
+                #FF0000,
+                #FF0000 10px,
+                #FFFF00 10px,
+                #FFFF00 20px,
+                #00FF00 20px,
+                #00FF00 30px,
+                #00FFFF 30px,
+                #00FFFF 40px,
+                #0000FF 40px,
+                #0000FF 50px,
+                #FF00FF 50px,
+                #FF00FF 60px
+            );
+            margin: 20px 0;
+        }
+
+        /* MOBILE RESPONSIVE STYLES */
+        @media screen and (max-width: 768px) {
+            h1 {
+                font-size: 1.8em;
+            }
+
+            .tagline {
+                font-size: 1.1em;
+            }
+
+            nav {
+                padding: 5px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px 8px;
+                font-size: 0.9em;
+                padding: 8px 12px;
+            }
+
+            .marquee {
+                font-size: 1em;
+            }
+
+            .content, .services, .gallery, .testimonials {
+                padding: 15px;
+            }
+
+            h2 {
+                font-size: 1.3em;
+            }
+
+            p {
+                font-size: 1em;
+            }
+
+            .services li {
+                font-size: 0.95em;
+                padding: 12px;
+            }
+
+            .gallery-grid {
+                gap: 10px;
+            }
+
+            .gallery-item {
+                max-width: 100%;
+                padding: 8px;
+            }
+
+            .gallery-item img {
+                max-width: 100%;
+                height: auto;
+            }
+
+            .testimonial {
+                padding: 12px;
+                font-size: 0.95em;
+            }
+
+            .guestbook-btn {
+                font-size: 1.2em;
+                padding: 12px 20px;
+            }
+
+            footer {
+                padding: 15px;
+            }
+
+            footer p {
+                font-size: 0.85em;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            .container {
+                padding: 5px;
+            }
+
+            h1 {
+                font-size: 1.4em;
+            }
+
+            .tagline {
+                font-size: 0.9em;
+            }
+
+            header {
+                padding: 15px 10px;
+            }
+
+            nav a {
+                display: block;
+                margin: 5px auto;
+                width: 80%;
+                text-align: center;
+            }
+
+            .gallery-item {
+                border-width: 3px;
+            }
+
+            .gallery-item p {
+                font-size: 0.8em;
+            }
+
+            .counter {
+                font-size: 0.85em;
+            }
+
+            .guestbook-btn {
+                font-size: 1em;
+                padding: 10px 15px;
+                margin: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔬 MORPHOGENIX 🔬<br>IMAGING SOLUTIONS</h1>
+            <p class="tagline">★ STANDING TALL IN MICROSCOPY SINCE 1995! ★</p>
+            <p style="color: #000000; font-size: 1.2em;">We go DEEP into your samples!</p>
+        </header>
+
+        <div class="marquee">
+            <span class="marquee-content">
+                🔥 HOT NEWS: We just ERECTED a new state-of-the-art microscope in our facility! 🔥
+                Our RIGID quality standards ensure FIRM results every time! 💪
+                PENETRATING insights into cellular structures! 🧬
+                We're THROBBING with excitement about our new LONG-range objectives! 🔬
+            </span>
+        </div>
+
+        <nav>
+            <a href="#about">ABOUT US</a>
+            <a href="#services">SERVICES</a>
+            <a href="#gallery">GALLERY</a>
+            <a href="#testimonials">TESTIMONIALS</a>
+            <a href="#contact">CONTACT</a>
+            <a href="feeding_readout.html">FEEDING READOUT</a>
+        </nav>
+
+        <div class="content" id="about">
+            <h2>✨ ABOUT OUR FIRM ✨</h2>
+            <p>
+                Welcome to <strong>MORPHOGENIX IMAGING SOLUTIONS</strong> – where we've been
+                <em>probing the depths</em> of microscopy for nearly three decades! Our team of
+                <strong>stiff</strong>ly professional scientists has been <em>thrusting</em> the
+                boundaries of what's possible in biological imaging.
+            </p>
+            <p>
+                We <strong>erected</strong> our first microscope in 1995, and since then we've been
+                <em>penetrating</em> the mysteries of cellular biology with unprecedented <strong>vigor</strong>.
+                Our instruments are known for their impressive <strong>length</strong> and remarkable
+                <strong>girth</strong> of their optical chambers, ensuring <em>deep tissue penetration</em>
+                for all your imaging needs.
+            </p>
+            <p>
+                At Morphogenix, we believe in <strong>going hard</strong> on quality. Our microscopes
+                remain <em>upright and rigid</em> even during the most <strong>intense</strong> imaging
+                sessions. We promise results that will leave you <em>breathless</em> and
+                <strong>fully satisfied</strong>!
+            </p>
+        </div>
+
+        <hr>
+
+        <div class="services" id="services">
+            <h2>🛠️ OUR ROCK-HARD SERVICES 🛠️</h2>
+            <ul>
+                <li><strong>Deep Tissue Penetration Microscopy</strong> - We go ALL the way in! Our probes reach depths others can only dream of.</li>
+                <li><strong>Extended Shaft Objective Lenses</strong> - Extra long for those hard-to-reach spots. Size DOES matter in microscopy!</li>
+                <li><strong>Turgid Cell Imaging</strong> - We capture cells at their most SWOLLEN and engorged state.</li>
+                <li><strong>Pulsating Fluorescence Detection</strong> - Watch your samples THROB with vibrant colors!</li>
+                <li><strong>Stiff Sample Preparation</strong> - We keep things RIGID for optimal imaging. No flaccid samples here!</li>
+                <li><strong>Climactic Z-Stack Acquisition</strong> - Build up to the PEAK of resolution with our multi-layer imaging!</li>
+                <li><strong>Tumescent Tissue Analysis</strong> - Specializing in swelling dynamics and engorgement studies.</li>
+            </ul>
+        </div>
+
+        <hr>
+
+        <div class="gallery" id="gallery">
+            <h2>📸 OUR IMPRESSIVE SPECIMEN GALLERY 📸</h2>
+            <p style="text-align: center; color: #FFFF00;">
+                Feast your eyes on these <strong>STUNNING</strong> images! All specimens captured
+                in their most <em>erect</em> and <strong>engorged</strong> state!
+            </p>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="image_data/bigfig.jpg" alt="Specimen 1">
+                    <p>🔬 "Elongated Cellular Protrusion" - Notice the impressive length!</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="image_data/fig3_crop.jpg" alt="Specimen 2">
+                    <p>🧬 "Turgid Membrane Extension" - Fully engorged specimen!</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="image_data/197ce570-c4ca-4af5-b601-5616c837ad98.jpg" alt="Specimen 3">
+                    <p>🔍 "Rigid Cytoplasmic Structure" - Standing at attention!</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="image_data/f21c8943-633d-4488-9f9c-2e92a13896e9.jpg" alt="Specimen 4">
+                    <p>💉 "Tumescent Tissue Sample" - Peak swelling achieved!</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="image_data/em_crop.jpg" alt="Specimen 5">
+                    <p>🧪 "Erected Filament Bundle" - Remarkable stiffness!</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="image_data/img2.jpg" alt="Specimen 6">
+                    <p>⚗️ "Pulsating Organelle" - Throbbing with life!</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="image_data/img_3172.png" alt="Specimen 7">
+                    <p>🔬 "Swollen Vesicle Formation" - Maximum girth observed!</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="image_data/img_3194.jpg" alt="Specimen 8">
+                    <p>🧫 "Upright Protein Complex" - Stiff and proud!</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="image_data/img_5700.jpg" alt="Specimen 9">
+                    <p>🔭 "Deep Penetration Capture" - We went ALL the way!</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="image_data/joces_123_9_coverfig.png" alt="Specimen 10">
+                    <p>🧬 "Engorged Cell Division" - Splitting with vigor!</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="image_data/withtdrd7a_c1.png" alt="Specimen 11">
+                    <p>💫 "Throbbing Fluorescent Body" - Pulsating intensity!</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="image_data/13071_2021_5082_fig3_html.jpg" alt="Specimen 12">
+                    <p>🔬 "Extended Specimen Analysis" - Full length exposure!</p>
+                </div>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="testimonials" id="testimonials">
+            <h2>💬 SATISFIED CUSTOMERS 💬</h2>
+
+            <div class="testimonial">
+                "Morphogenix really knows how to handle a long probe! Their penetrating
+                analysis left me completely satisfied. I've never seen such impressive length
+                in my specimens before!"
+                <p class="testimonial-author">- Dr. Richard Johnson, Hard Tissue Laboratory</p>
+            </div>
+
+            <div class="testimonial">
+                "The way they erected that new microscope was truly a sight to behold.
+                Their staff remained stiff and professional throughout the entire session.
+                10/10 would let them probe my samples again!"
+                <p class="testimonial-author">- Prof. Willy Longfellow, Institute for Turgid Studies</p>
+            </div>
+
+            <div class="testimonial">
+                "I was blown away by the girth of their objective lenses! They really know
+                how to go deep. My cells have never looked more engorged and vibrant!"
+                <p class="testimonial-author">- Dr. Peter Hardmann, Swelling Dynamics Research Center</p>
+            </div>
+
+            <div class="testimonial">
+                "When other companies go soft on quality, Morphogenix stays ROCK HARD.
+                Their rigid standards and firm commitment to excellence really shows in every
+                throbbing pixel of my images!"
+                <p class="testimonial-author">- Dr. Rod Stiffy, Tumescence Research Institute</p>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="content" id="contact">
+            <h2>📞 GET IN TOUCH WITH OUR FIRM 📞</h2>
+            <p style="text-align: center;">
+                Ready to experience our <strong>deep penetration</strong> imaging services?<br>
+                Want to see how <em>erect</em> our microscopes stand?<br>
+                Curious about the <strong>length</strong> of our probes?<br><br>
+                <span class="hot-icon">🔥</span> DON'T BE SHY! <span class="hot-icon">🔥</span><br><br>
+                <strong>Call our HOTLINE:</strong> 1-800-GO-RIGID<br>
+                <strong>Fax us hard:</strong> 1-800-FAX-STIF<br><br>
+                <a href="mailto:probe@morphogenix.com" class="email-link">📧 probe@morphogenix.com</a>
+            </p>
+
+            <p style="text-align: center;">
+                <a href="#" class="guestbook-btn">📝 SIGN OUR GUESTBOOK! 📝</a>
+            </p>
+        </div>
+
+        <div class="counter">
+            <p>👁️ YOU ARE VISITOR NUMBER: <strong style="font-size: 1.5em; color: #FF0000;">069,420</strong> 👁️</p>
+            <p>This page is best viewed with Netscape Navigator 3.0 at 800x600!</p>
+        </div>
+
+        <div class="construction">
+            <p style="color: #FFFF00; font-size: 1.3em;">🚧 WEBSITE UNDER CONSTRUCTION 🚧</p>
+            <p style="color: #00FFFF;">More EXCITING content coming soon! We're working HARD on it!</p>
+            <p style="font-size: 2em;">🏗️👷🔨</p>
+        </div>
+
+        <footer>
+            <p><strong>© 2025 MORPHOGENIX IMAGING SOLUTIONS</strong></p>
+            <p>"We Stay HARD So You Don't Have To!"™</p>
+            <p style="font-size: 0.8em; color: #FFFFFF;">
+                Member of the International Society for Rigid Microscopy (ISRM)<br>
+                Certified in Deep Penetration Techniques since 1995<br>
+                Award-winning Turgid Imaging Services
+            </p>
+            <hr>
+            <p style="font-size: 0.7em;">
+                <a href="#" style="color: #00FFFF;">Webmaster</a> |
+                <a href="#" style="color: #00FFFF;">Site Map</a> |
+                <a href="#" style="color: #00FFFF;">Links</a> |
+                <a href="#" style="color: #00FFFF;">Awards</a>
+            </p>
+            <p style="color: #FFFFFF;">Made with 💕 and excessive &lt;blink&gt; tags</p>
+            <hr>
+            <p style="font-size: 0.6em; color: #FFFF99; font-style: italic;">
+                ⚠️ DISCLAIMER: This is a satirical website created for comedic purposes only.
+                Morphogenix Imaging Solutions is not a real company. Any resemblance to actual
+                microscopy companies, living or dead, or actual events is purely coincidental.
+                No specimens were harmed in the making of this website. Please image responsibly. ⚠️
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
+
